@@ -1,0 +1,52 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e1b4b);
+}
+
+.card {
+  width: min(560px, calc(100% - 48px));
+  padding: 32px;
+  border: 1px solid rgb(255 255 255 / 12%);
+  border-radius: 20px;
+  background: rgb(15 23 42 / 82%);
+  box-shadow: 0 24px 60px rgb(0 0 0 / 35%);
+}
+
+.eyebrow {
+  color: #a5b4fc;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+h1 {
+  margin-top: 8px;
+  font-size: clamp(2rem, 8vw, 4rem);
+}
+
+code {
+  color: #c4b5fd;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 18px;
+  background: #6366f1;
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #818cf8;
+}
